@@ -32,7 +32,9 @@ gantt
 
 ```
 
-## 📚Resources
+## 🚀 Completed pitches
+
+## 📚 Resources
 
 We will try to follow the pattern `shaping, betting, building`
 
