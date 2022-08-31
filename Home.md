@@ -1,11 +1,8 @@
 # Feature shaping
 
-<aside>
-🗓️ **Next Pitch due date**: September 20, 2022
-
-</aside>
-
 ## 📅 Timelines
+
+🗓️ **Next Pitch due date**: September 20, 2022
 
 ```mermaid
 gantt
