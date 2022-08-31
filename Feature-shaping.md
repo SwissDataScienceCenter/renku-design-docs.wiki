@@ -1,5 +1,3 @@
-# Feature shaping
-
 ## 📅 Timelines
 
 🗓️ **Next Pitch due date**: September 20, 2022
