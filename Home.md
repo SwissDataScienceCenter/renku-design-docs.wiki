@@ -4,7 +4,7 @@ Here we track the status of feature shaping and RFCs.
 
 ### 📅 Timelines
 
-🗓️ **Next Pitch due date**: November 21, 2022
+**Next Pitch due date**: November 21, 2022
 
 ```mermaid
 gantt
