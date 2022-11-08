@@ -43,6 +43,10 @@ gantt
 
 - ✅ [Workflow listing and browsing in the UI](https://github.com/SwissDataScienceCenter/renku-design-docs/blob/main/feature-pitches/001-project-workflows-ui-view/001-project-workflows-ui-view.md)
 
+### 🏗️ Building
+
+- [File-based workflows](https://github.com/SwissDataScienceCenter/renku-design-docs/tree/main/feature-pitches/002-file-based-workflows)
+
 ### 📚 Resources
 
 We will try to follow the pattern `shaping, betting, building`
