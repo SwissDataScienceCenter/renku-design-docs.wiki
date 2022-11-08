@@ -5,7 +5,7 @@
 ```mermaid
 gantt
 %%{init: { 'theme': 'forest' } }%%
-    title Workflow feature cycles
+    title Feature build cycles
     dateFormat  YYYY-MM-DD
     axisFormat  %d-%m
 
