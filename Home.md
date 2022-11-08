@@ -62,14 +62,14 @@ We will try to follow the pattern `shaping, betting, building`
 
 ## built! 👾
 
-- ✅ [New workflow commands](https://github.com/SwissDataScienceCenter/renku-design-docs/tree/main/rfcs/001-new-workflow-commands)
-- ✅ [Core service API versioning](https://github.com/SwissDataScienceCenter/renku-design-docs/tree/main/rfcs/002-core-service-api-versioning)
+- ✅ [New workflow commands](https://github.com/SwissDataScienceCenter/renku-design-docs/blob/main/rfcs/001-new-workflow-commands/001-new-workflow-commands.md)
+- ✅ [Core service API versioning](https://github.com/SwissDataScienceCenter/renku-design-docs/blob/main/rfcs/002-core-service-api-versioning/002-core-service-api-versioning.md)
 - ✅ [Running sessions from the CLI](https://github.com/SwissDataScienceCenter/renku-design-docs/blob/main/rfcs/003-interactive-session/003-interactive-session.md)
-- ✅ [Activities and Plans via the Renku API](https://github.com/SwissDataScienceCenter/renku-design-docs/tree/main/rfcs/006-renku-api-activities-plans)
+- ✅ [Activities and Plans via the Renku API](https://github.com/SwissDataScienceCenter/renku-design-docs/blob/main/rfcs/006-renku-api-activities-plans/006-renku-api-activities-plans.md)
 
 ## in-progress 🚧
 
-- [External data handling](https://github.com/SwissDataScienceCenter/renku-design-docs/tree/main/rfcs/007-external-data-handling)
-- [Custodian S3 Credentials](https://github.com/SwissDataScienceCenter/renku-design-docs/tree/main/rfcs/005-custodian-s3-credentials)
+- [External data handling](https://github.com/SwissDataScienceCenter/renku-design-docs/blob/main/rfcs/007-external-data-handling/007-external-data-handling.md)
+- [Custodian S3 Credentials](https://github.com/SwissDataScienceCenter/renku-design-docs/blob/main/rfcs/005-custodian-s3-credentials/005-custodian-s3-credentials.md)
 
 
